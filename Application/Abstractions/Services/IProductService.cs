@@ -4,6 +4,11 @@ namespace Application.Abstractions.Services
 {
     public interface IProductService
     {
+        /// <summary>
+        /// Получить товар по id.
+        /// </summary>
+        /// <param name="id">Id товара.</param>
+        /// <returns></returns>
         Product GetById(int id);
 
         List<Product> GetProducts(ProductFilter productFilter);
